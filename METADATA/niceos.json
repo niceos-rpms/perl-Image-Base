@@ -1,0 +1,97 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-image-base:perl-image-base:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(ExtUtils::MakeMaker)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Image-Base@1.17-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0ff5ac073eed501c2c3b559b93560b0b4215ea3ea9a3abbd3a04e76fc207ad79",
+  "metadata_format": 2,
+  "package_dir": "perl-Image-Base",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Image-Base.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Image-Base-1.17.tar.gz",
+        "gost12": "33e50ebf0d417bb90bc9957b0a939e3e16f8216356bb5002a92ac325aaeb37a5",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Image-Base-1.17.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/K/KR/KRYDE/Image-Base-1.17.tar.gz",
+        "sha256": "f6d0d4d03026ba6a19d2ac3495171fc123522345630cadc7f43b53a667b95f81",
+        "size": 31195,
+        "token": "https://cpan.metacpan.org/authors/id/K/KR/KRYDE/Image-Base-1.17.tar.gz",
+        "wanted": "Image-Base-1.17.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.17-1",
+    "gost12": "22ebe0be80107a758f03a2c37e5bb4d575dfac2fe179787c58bfae73776cacd0",
+    "license": "LGPLv2+",
+    "name_tag": "perl-Image-Base",
+    "preprocessed_sha256": "b849b265217933bc66e5aa266bdebd2287484ee35ef5083f51eff884f3958201",
+    "release": "1",
+    "sha256": "90e1e2c1af3ada2f104489eae57cc043bd6bbaa632e18530713438d254b66814",
+    "summary": "Base class for loading, manipulating and saving images in Perl",
+    "url": "https://metacpan.org/release/Image-Base",
+    "version": "1.17"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

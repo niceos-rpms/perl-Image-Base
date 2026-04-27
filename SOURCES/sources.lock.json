@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Image-Base-1.17.tar.gz",
+      "gost12": "33e50ebf0d417bb90bc9957b0a939e3e16f8216356bb5002a92ac325aaeb37a5",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Image-Base-1.17.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/K/KR/KRYDE/Image-Base-1.17.tar.gz",
+      "sha256": "f6d0d4d03026ba6a19d2ac3495171fc123522345630cadc7f43b53a667b95f81",
+      "size": 31195,
+      "token": "https://cpan.metacpan.org/authors/id/K/KR/KRYDE/Image-Base-1.17.tar.gz",
+      "wanted": "Image-Base-1.17.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Image-Base",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.17-1",
+    "name": "perl-Image-Base",
+    "release": "1",
+    "version": "1.17"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Image-Base.spec",
+    "gost12": "22ebe0be80107a758f03a2c37e5bb4d575dfac2fe179787c58bfae73776cacd0",
+    "preprocessed_sha256": "b849b265217933bc66e5aa266bdebd2287484ee35ef5083f51eff884f3958201",
+    "sha256": "90e1e2c1af3ada2f104489eae57cc043bd6bbaa632e18530713438d254b66814"
+  }
+}

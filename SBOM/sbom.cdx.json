@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Image-Base"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPLv2+"
+          }
+        }
+      ],
+      "name": "perl-Image-Base",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Image-Base"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.17-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "90e1e2c1af3ada2f104489eae57cc043bd6bbaa632e18530713438d254b66814"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0ff5ac073eed501c2c3b559b93560b0b4215ea3ea9a3abbd3a04e76fc207ad79"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Image-Base@1.17-1",
+      "type": "library",
+      "version": "1.17-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f6d0d4d03026ba6a19d2ac3495171fc123522345630cadc7f43b53a667b95f81"
+        }
+      ],
+      "name": "Image-Base-1.17.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/K/KR/KRYDE/Image-Base-1.17.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Image-Base-1.17.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Image-Base"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPLv2+"
+          }
+        }
+      ],
+      "name": "perl-Image-Base",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Image-Base"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.17-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "90e1e2c1af3ada2f104489eae57cc043bd6bbaa632e18530713438d254b66814"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0ff5ac073eed501c2c3b559b93560b0b4215ea3ea9a3abbd3a04e76fc207ad79"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Image-Base@1.17-1",
+      "type": "library",
+      "version": "1.17-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
